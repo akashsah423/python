@@ -1,0 +1,4 @@
+name:akash sah
+age:21
+marks:56
+subject:python
